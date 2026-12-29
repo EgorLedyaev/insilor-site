@@ -179,9 +179,10 @@ async function handleLeadPost(
 
   const createdAt = new Date().toISOString();
 
+  let storedInD1 = false;
   if (env.DB) {
     try {
-      await env.DB.prepare(
+      const result = await env.DB.prepare(
         "INSERT INTO leads (created_at, name, contact, industry, comment, lang, source_url) VALUES (?, ?, ?, ?, ?, ?, ?)",
       )
         .bind(
@@ -194,17 +195,26 @@ async function handleLeadPost(
           sourceUrl || null,
         )
         .run();
+      if (!result.success) {
+        console.error(
+          "Failed to insert lead into D1:",
+          result.error ?? "unknown error",
+        );
+        return jsonResponse({ ok: false, error: "Storage error" }, 500);
+      }
+      storedInD1 = true;
     } catch (err) {
       console.error("Failed to insert lead into D1:", err);
       return jsonResponse({ ok: false, error: "Storage error" }, 500);
     }
   }
 
+  let notifiedTelegram = false;
   const botToken = env.TELEGRAM_BOT_TOKEN?.trim();
   const chatId = env.TELEGRAM_CHAT_ID?.trim();
   if (botToken && chatId) {
     try {
-      await notifyTelegram(botToken, chatId, {
+      notifiedTelegram = await notifyTelegram(botToken, chatId, {
         createdAt,
         name,
         contact,
@@ -213,9 +223,22 @@ async function handleLeadPost(
         lang,
         sourceUrl,
       });
+      if (!notifiedTelegram) {
+        console.error("Telegram lead notification returned non-OK status");
+      }
     } catch (err) {
       console.error("Failed to send Telegram lead notification:", err);
     }
+  }
+
+  if (!storedInD1 && !notifiedTelegram) {
+    console.error(
+      "Lead delivery failed: no D1 storage and Telegram notification did not succeed",
+    );
+    return jsonResponse(
+      { ok: false, error: "Lead delivery temporarily unavailable" },
+      503,
+    );
   }
 
   return jsonResponse({ ok: true }, 200);
@@ -263,6 +286,10 @@ export default {
         });
       }
       return jsonResponse({ ok: false, error: "Method not allowed" }, 405);
+    }
+
+    if (normalizedPath === "/api" || normalizedPath.startsWith("/api/")) {
+      return jsonResponse({ ok: false, error: "Not found" }, 404);
     }
 
     return env.ASSETS.fetch(request);
