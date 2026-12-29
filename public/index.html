@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Insilor: On-Premise платформа оптимизации промышленных рецептур и молекулярного дизайна</title>
+    <meta
+      name="description"
+      content="Insilor: точность прогноза R² 0,85–0,99 (медиана 0,855), сокращение лабораторных замесов до 79% (медиана 42,8%), отсев до 77% (в среднем 65,1%) и снижение себестоимости сырья до 65% (в среднем 25,5%) в контуре On-Premise."
+    />
+    <link rel="canonical" href="https://insilor.com/" />
+    <link rel="alternate" hreflang="ru" href="https://insilor.com/" />
+    <link rel="alternate" hreflang="en" href="https://insilor.com/?lang=en" />
+    <link rel="alternate" hreflang="x-default" href="https://insilor.com/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Insilor" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:url" content="https://insilor.com/" />
+    <meta
+      property="og:title"
+      content="Insilor: On-Premise платформа оптимизации рецептур и молекулярного дизайна"
+    />
+    <meta
+      property="og:description"
+      content="Точность прогноза R² 0,85–0,99, сокращение лабораторных замесов до 79% (медиана 42,8%), отсев слабых составов до 77% (в среднем 65,1%) и снижение себестоимости сырья до 65% (в среднем 25,5%) при 94,6% покрытии 90%-коридора."
+    />
+    <meta property="og:image" content="https://insilor.com/og-cover.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Insilor: Industrial Formulation &amp; Molecular Design Platform" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Insilor: Industrial Formulation &amp; Molecular Design Platform"
+    />
+    <meta
+      name="twitter:description"
+      content="Forecast R² 0.85–0.99 (median 0.855), up to 79% lab runs reduction (median 42.8%), up to 77% pre-synthesis screening (avg 65.1%), up to 65% raw material cost reduction (avg 25.5%), 94.6% interval coverage."
+    />
+    <meta name="twitter:image" content="https://insilor.com/og-cover.png" />
+
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F172A'/%3E%3Cpath d='M8.5 9.5H11.5V22.5H8.5V9.5Z' fill='%23FFFFFF'/%3E%3Cpath d='M14.5 9.5H17.4L21.5 17.4V9.5H24.2V22.5H21.4L17.2 14.5V22.5H14.5V9.5Z' fill='%233B82F6'/%3E%3C/svg%3E"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Insilor",
+        "url": "https://insilor.com/",
+        "logo": "https://insilor.com/og-cover.png",
+        "email": "contact@insilor.com",
+        "sameAs": [
+          "https://t.me/insilor_rnd"
+        ],
+        "description": "Industrial on-premise in silico R&D platform for formulation optimization and molecular additive design."
+      }
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Insilor",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "Industrial R&D & Formulation Optimization",
+        "operatingSystem": "Linux, Docker, Kubernetes, Web",
+        "url": "https://insilor.com/",
+        "image": "https://insilor.com/og-cover.png",
+        "inLanguage": ["ru", "en"],
+        "description": "On-premise in silico R&D software for optimizing multi-component chemical formulations and specialty additive analogs under strict ISO, ASTM, REACH, IFRA, and GOST tolerances.",
+        "featureList": [
+          "Automated Excel/CSV lab log audit with 100% mass-balance validation",
+          "Blind validation with calibrated 90% confidence corridors and archive-zone guards",
+          "Constrained Pareto optimization for cost vs performance",
+          "Incompatible pair rules, component ratio rules, and cost & substitution scenarios",
+          "Molecular additive analog screening and synthesis route planning",
+          "Isolated Linux / Private VPC deployment with neutral component masking and SIEM audit"
+        ]
+      }
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Какой минимальный объём лабораторного архива нужен для старта?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Для слепого ретро-теста и подбора первых кандидатов достаточно от 50 исторических замесов (на однородных системах от 20–30 замесов) в обычном Excel или CSV с массовыми долями сырья и замерами целевых свойств."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Как защищены коммерческие рецептуры: On-Premise и обезличивание сырья?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Платформа разворачивается в закрытом контуре заказчика (Private VPC или локальные серверы Linux) без исходящего трафика и без сохранения копий архивов снаружи. Для стартового ретро-теста можно передать обезличенный файл с нейтральными кодами компонентов: расчётная точность при этом не меняется."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Как устроен 4-недельный пилот и что получает лаборатория?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Неделя 1: слепой ретро-тест на архиве заказчика с отчётом точности и расчётом экономии. Недели 2–3: выдача паспортов 3–5 кандидатов (PDF и карта варки XLSX) и контрольные варки в ЦЗЛ. Неделя 4: занесение факта варок, пересчёт модели и согласование развёртывания в контуре."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Кому принадлежат права на найденные рецептуры и обученные модели?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Исключительные права на исходные лабораторные журналы, обученные внутри контура модели и все найденные рецептурные кандидаты на 100% принадлежат заказчику. Данные одного предприятия никогда не используются для обучения моделей других клиентов."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "В каких химических отраслях применим Insilor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Платформа подходит для любых многокомпонентных рецептур с балансом масс 100% и измеримыми свойствами: полимерные и кабельные компаунды, ПАВ и бытовая химия, ЛКМ и покрытия, строительные смеси и бетоны, буровые растворы, клеи, герметики и смазочные материалы."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Нужно ли заранее вычищать цеховые Excel-журналы перед пилотным тестом?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Нет. Встроенный модуль разбора объединяет синонимы сырья из разных листов Excel, выявляет отклонения баланса масс от 100% и автоматически помечает аномальные лабораторные замеры до обучения модели."
+            }
+          }
+        ]
+      }
+    </script>
+    <script type="module" crossorigin src="./assets/index-B0LNDp8-.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/vendor-react-BgWCUZd2.js">
+    <link rel="modulepreload" crossorigin href="./assets/demo-snapshot-CCJD2rOB.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-CHi4imqa.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <main style="max-width:860px;margin:40px auto;padding:0 20px;font-family:system-ui,sans-serif;color:#181715;line-height:1.6;">
+        <h1>Insilor: On-Premise платформа оптимизации промышленных рецептур и молекулярного дизайна</h1>
+        <p>
+          Insilor обеспечивает точность прогноза R² 0,85–0,99 (медиана 0,855 по более чем 20 отраслевым архивам),
+          сокращает число лабораторных замесов до 79% (медиана 42,8%), отсеивает до 77% слабых составов до варки (в среднем 65,1%),
+          снижает сырьевую себестоимость до 65% (в среднем 25,5% по отраслевым архивам с прайс-листами при 0 нарушений допусков) и удерживает 94,6% покрытия 90%-коридора.
+        </p>
+        <h2>Проверенные отраслевые кейсы</h2>
+        <ul>
+          <li><strong>Буровой раствор ВБР-2:</strong> 620 замесов, PV R² 0,983 / фильтрация R² 0,954, 8/8 проходных составов, экономия до 60,3%.</li>
+          <li><strong>Кабельный HFFR-компаунд:</strong> 233 замеса (216 уникальных), LOI R² 0,911 / TS R² 0,813, 8/8 проходных составов, экономия до 10,4%.</li>
+          <li><strong>Бессульфатная ПАВ-система:</strong> 812 замесов, качество отбора 0,860 / 0,874, отсев до 46,3% лишних варок, экономия до 53,4%.</li>
+          <li><strong>Высокопрочная вяжущая смесь ССС:</strong> 1 030 замесов (826 уникальных), прочность R² 0,899, 8/8 проходных составов, экономия до 24,7%.</li>
+        </ul>
+        <h2>Безопасность и развёртывание</h2>
+        <p>
+          Автономное развёртывание в Private VPC или на локальных серверах Linux (Docker / Kubernetes) без исходящего трафика и сохранения копий снаружи, обезличивание названий сырья под нейтральными кодами и экспорт журнала аудита в CSV / SIEM JSON.
+        </p>
+        <p>
+          Контакты: <a href="mailto:contact@insilor.com">contact@insilor.com</a> · Telegram: <a href="https://t.me/insilor_rnd">@insilor_rnd</a> ·
+          <a href="/llms.txt">llms.txt</a> · <a href="/gamma">Кейс HFFR</a> · <a href="/pg">Кейс ПАВ</a> · <a href="/demo">Интерактивный стенд</a>.
+        </p>
+      </main>
+    </noscript>
+  </body>
+</html>

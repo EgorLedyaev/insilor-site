@@ -1,0 +1,59 @@
+# Insilor
+
+> Insilor is an industrial on-premise in silico R&D platform for multi-component formulation optimization, adaptive lab batch planning, and specialty additive screening. Across 20+ real industrial archives: blind-test R² 0.85–0.99 on key tasks (median 0.855), up to 79% lab runs reduction (median 42.8%, pass rate 66.6% vs 34.2% random), up to 77% pre-synthesis screening (avg 65.1% at 90% recall), up to 65% raw material cost reduction (avg 25.5% across priced industrial archives, 0 constraint violations), and 94.6% empirical 90% interval coverage. Safe non-executable model storage and commercially clean enterprise licensing.
+
+## Core Capabilities
+
+- **Formulation Optimization:** Audits raw multi-sheet Excel/CSV lab logs, checks 100% mass balance, detects laboratory outliers, runs blind validation with calibrated 90% prediction corridors, shop-floor dosing robustness (±0.5%), and archive-zone guards, and generates cost-vs-performance Pareto candidates with 3-scale XLSX lab tech cards and 1-page PDF sheets.
+- **Offline Molecular Screening:** Runs 10 offline local screening modules covering Surfactant CMC (R² 0.78), Skin Sensitization, REACH Biodegradability, Toxicity screening, LogS, LogD, Polymer Tg, Polymer Density, and 0% 1,4-dioxane control.
+- **Live Constraints, Cost & Substitution Scenarios & Lab Planner:** Enforces exact 100% simplex balance, ingredient min/max bounds, incompatible pair rules (A ⊥ B), component ratio rules (A / B), interactive cost & substitution scenarios, batch drift micro-correction (±0.2–2.0%), and adaptive next-batch planning.
+
+## Target Industries
+
+- Polymers & Halogen-Free Cable Compounds (HFFR, extrusion, conductive percolation)
+- Surfactants, Home Care & Personal Care Formulations (sulfate-free, salt-thickening rheology, 1,4-dioxane & IFRA compliance)
+- Oilfield Chemistry & Water-Based Drilling Fluids
+- Construction Chemistry, High-Strength Binders & Concrete Admixtures
+- Coatings, Paints, Adhesives, Sealants & Industrial Lubricants
+
+## Verified Industrial Benchmarks (Blind Validation)
+
+All benchmark results below are evaluated on peer-reviewed open laboratory datasets with zero formulation overlap between training and test folds:
+
+1. **Cable HFFR Polymer Compound.** (233 lab runs, 216 unique formulations)
+   - Blind accuracy: Limiting Oxygen Index (LOI) R² = 0.911 (90% corridor coverage 92.5%), Tensile Strength (TS) R² = 0.813.
+   - Pareto front: 8/8 passing formulations, raw material saving up to 10.4% under LOI ≥ 28% and TS ≥ 18 MPa.
+   - Interactive case: https://insilor.com/gamma
+
+2. **Sulfate-Free Liquid Surfactant System.** (812 lab runs / 294 phase-stable formulations)
+   - Blind accuracy: Phase Stability score 0.860 (90% coverage 90.9%), Shear-Thinning Rheology score 0.874.
+   - Screening: skips 46.3% of lab runs at 90% recall (38.0% at 95% recall).
+   - Pareto front: 8/8 candidates inside archive zone, strict anionic/cationic incompatibility guards and 1,4-dioxane / IFRA / REACH limits.
+   - Interactive case: https://insilor.com/pg
+
+3. **Water-Based Drilling Fluid (WBM-2).** (620 lab runs)
+   - Blind accuracy: Plastic Viscosity R² = 0.983, Yield Point R² = 0.980, API Fluid Loss R² = 0.954, 10-min Gel Strength R² = 0.944.
+   - Pareto front: 8/8 passing formulations, reagent cost reduction up to 60.3% inside tolerances, 68.4% fewer lab runs in guided planning.
+   - Interactive case: https://insilor.com/demo
+
+4. **High-Strength Construction Binder Mix.** (1,030 runs / 826 unique formulations)
+   - Blind accuracy: Compressive Strength R² = 0.899 (90% corridor coverage 90.0%).
+   - Pareto front: 8/8 passing formulations, binder cost reduction up to 24.7%.
+   - Interactive case: https://insilor.com/demo
+
+## Security, On-Premise & IP Protection
+
+- **Deployment:** Private Cloud / VPC or isolated Linux servers (Docker / Kubernetes) with zero outbound internet requests and no external data retention.
+- **Component Masking:** Labs can replace commercial ingredient names with neutral codes for blind retro-tests without changing mathematical results.
+- **Governance:** Tenant row-level isolation, RBAC access controls, and immutable audit trail exportable to CSV and SIEM JSON.
+- **IP Ownership:** 100% of uploaded archives, trained models, and discovered candidate formulations belong exclusively to the customer.
+
+## Key Links & Contacts
+
+- Website: https://insilor.com/
+- Cable HFFR Interactive Demo: https://insilor.com/gamma
+- Surfactant & Home Care Interactive Demo: https://insilor.com/pg
+- Full 8-Case Interactive Workspace: https://insilor.com/demo
+- Privacy Policy: https://insilor.com/#/privacy
+- Email: contact@insilor.com
+- Telegram: https://t.me/insilor_rnd
